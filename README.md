@@ -82,22 +82,22 @@ See [all Postman and Swagger UI screenshots](docs/screenshots.md).
 
 #### HTTPS
 ```sh
-git clone https://github.com/Asim-Tahir/taskflow-be.git
+git clone https://github.com/Asim-Tahir/taskflow.git
 ```
 
 #### SSH
 ```sh
-git clone git@github.com:Asim-Tahir/taskflow-be.git
+git clone git@github.com:Asim-Tahir/taskflow.git
 ```
 
 #### GitHub CLI
 ```sh
-gh repo clone Asim-Tahir/taskflow-be
+gh repo clone Asim-Tahir/taskflow
 ```
 
 ### Change to the project directory:
 ```sh
-cd taskflow-be
+cd taskflow
 ```
 
 ### Install dependencies
